@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Letter of Gratitude</title>
+
+  <style>
+    :root {
+      --ink: #293241;
+      --muted: #687386;
+      --cream: #fffaf2;
+      --paper: #ffffff;
+      --accent: #c47b57;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 40px 18px;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, #f6dfd1 0, transparent 30%),
+        linear-gradient(135deg, #f8f1e8, #f3e4db);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .letter {
+      width: min(780px, 100%);
+      padding: clamp(34px, 7vw, 76px);
+      background: var(--paper);
+      border: 1px solid rgba(196, 123, 87, 0.2);
+      border-radius: 18px;
+      box-shadow: 0 24px 60px rgba(78, 57, 45, 0.15);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .letter::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto;
+      height: 8px;
+      background: linear-gradient(
+        90deg,
+        var(--accent),
+        #e8b695,
+        var(--accent)
+      );
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-family: Arial, sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--ink);
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      font-weight: 400;
+      line-height: 1.08;
+    }
+
+    .ornament {
+      width: 72px;
+      height: 3px;
+      margin: 24px 0 34px;
+      background: var(--accent);
+      border-radius: 10px;
+    }
+
+    .date {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 0.9rem;
+    }
+
+    p {
+      margin: 0 0 19px;
+      font-size: 1.08rem;
+      line-height: 1.85;
+    }
+
+    .highlight {
+      margin: 28px 0;
+      padding: 20px 24px;
+      color: #704a39;
+      background: var(--cream);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      font-size: 1.15rem;
+      font-style: italic;
+      line-height: 1.7;
+    }
+
+    .signature {
+      margin-top: 36px;
+    }
+
+    .signature p {
+      margin-bottom: 5px;
+    }
+
+    .name {
+      color: var(--accent);
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 22px 12px;
+      }
+
+      .letter {
+        border-radius: 12px;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: white;
+      }
+
+      .letter {
+        width: 100%;
+        border: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="letter">
+    <p class="eyebrow">A letter of gratitude</p>
+
+    <h1>Thank you for believing in me.</h1>
+
+    <div class="ornament"></div>
+
+    <p class="date">December 8, 2026</p>
+    
+    <p>Dear Sponsor,</p>
+
+    <p>
+      I just want to sincerely thank you po for sponsoring me and supporting me
+      throughout my college journey. I am truly grateful for the opportunity
+      you have given me and for believing in me. Malaking bagay po talaga ang
+      support ninyo.
+    </p>
+
+    <p>
+      Your generosity has helped me continue my education with more hope and
+      confidence. More than the financial assistance, your support reminds me
+      that there are people who believe in me and want to see me succeed. It
+      gives me extra motivation to keep going, even during those moments when
+      I'm always having a hardtime.
+    </p>
+
+    <div class="highlight">
+      I will always carry your kindness with me as I continue working hard,
+      pursuing my goals, and trying my best to survive college one deadline at
+      a time.
+    </div>
+
+    <p>
+      I promise to make the most of this opportunity and remain committed to
+      my studies. I will continue doing my best to learn, grow, and become the
+      person I hope to be. Thank you po for being part of my journey and for
+      helping me move closer to my dreams. I am deeply grateful to have your
+      support throughout college.
+    </p>
+
+    <p>
+      May God bless you and your family abundantly po. Thank you so much po—this
+      means more to me than you know!
+    </p>
+
+    <div class="signature">
+      <p>With sincere gratitude,</p>
+      <p class="name">Nuri</p>
+    </div>
+  </main>
+</body>
+  </html>
